@@ -1,21 +1,21 @@
-name: Pomysł
+name: Pomysł / Idea
 description: Propozycja nowej funkcji lub zmiany
 labels: ["idea"]
 body:
   - type: markdown
     attributes:
-      value: "Nie podawaj danych osobowych ani danych dzieci."
+      value: "Nie podawaj danych osobowych ani danych dzieci. / Do not include personal data or children's data."
   - type: textarea
     id: idea
     attributes:
-      label: Jaki masz pomysł?
+      label: Jaki masz pomysł? / Your idea
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Komu i do czego by się przydał?
+      label: Komu i do czego by się przydał? / Who is it for and why?
   - type: input
     id: age
     attributes:
-      label: Dla jakiego wieku dziecka (opcjonalnie)
+      label: Wiek dziecka (opcjonalnie) / Child age (optional)

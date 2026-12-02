@@ -1,5 +1,7 @@
 # SantuOS – zgłoszenia i pomysły
 
+[English version](README.en.md)
+
 To publiczne miejsce na **zgłoszenia błędów i pomysły** dla SantuOS, bezpiecznego systemu dla dzieci i rodzin.
 Kod źródłowy SantuOS nie jest tu publikowany, repozytorium służy tylko do rozmowy o systemie.
 
@@ -24,9 +26,3 @@ SantuOS to przyjazny system do nauki i codziennego korzystania z komputera: spok
 - Luki bezpieczeństwa zgłaszaj prywatnie (Security → Report a vulnerability), nie w publicznym zgłoszeniu.
 
 Zasady szczegółowo: [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
-
-# SantuOS: issues and ideas (EN)
-Links: https://updates.santuos.com/ (website), https://search.santuos.com/ (SantuSearch).
-Public place for **bug reports and ideas** for SantuOS. No source code here. Please do not include personal data or children's data. Report security issues privately via Security → Report a vulnerability.

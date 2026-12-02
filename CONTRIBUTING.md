@@ -1,3 +1,5 @@
+[English version](CONTRIBUTING.en.md)
+
 # Zasady zgłoszeń
 
 1. Opisz, co chciałeś zrobić, co się stało i czego oczekiwałeś.
