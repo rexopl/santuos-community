@@ -1,0 +1,21 @@
+name: Pomysł
+description: Propozycja nowej funkcji lub zmiany
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: "Nie podawaj danych osobowych ani danych dzieci."
+  - type: textarea
+    id: idea
+    attributes:
+      label: Jaki masz pomysł?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Komu i do czego by się przydał?
+  - type: input
+    id: age
+    attributes:
+      label: Dla jakiego wieku dziecka (opcjonalnie)

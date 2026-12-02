@@ -1,0 +1,26 @@
+name: Zgłoszenie błędu
+description: Coś nie działa w SantuOS
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Nie podawaj danych osobowych ani danych dzieci, haseł, PIN-ów i kodów."
+  - type: input
+    id: version
+    attributes:
+      label: Wersja SantuOS
+      placeholder: "np. 1.0.0-alpha64"
+  - type: textarea
+    id: what
+    attributes:
+      label: Co się stało?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Jak to powtórzyć?
+  - type: textarea
+    id: expected
+    attributes:
+      label: Czego oczekiwałeś?
