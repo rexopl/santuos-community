@@ -6,11 +6,13 @@ To publiczne miejsce na **zgłoszenia błędów i pomysły** dla SantuOS, bezpie
 Kod źródłowy SantuOS nie jest tu publikowany, repozytorium służy tylko do rozmowy o systemie.
 
 ## O projekcie
-SantuOS to przyjazny system do nauki i codziennego korzystania z komputera: spokojny pulpit, lokalny asystent Santu, narzędzia edukacyjne i kontrola rodzicielska. Rozwijamy też SantuSearch, wyszukiwarkę dla dzieci i młodzieży.
+SantuOS to przyjazny system do nauki i codziennego korzystania z komputera: spokojny pulpit, lokalny asystent Santu, narzędzia edukacyjne i kontrola rodzicielska. Rozwijamy też SantuSearch, wyszukiwarkę dla dzieci i młodzieży, oraz komunikator rodzinny z aplikacją dla rodzica (wersja testowa).
 
 ## Linki
-- Strona SantuOS (pobieranie, informacje): https://updates.santuos.com/
-- O projekcie: https://updates.santuos.com/about.html
+- Strona SantuOS (pobieranie, informacje): https://santuos.com/
+- System: https://santuos.com/alpha.html
+- Komunikator SantuOS (wersja testowa): https://santuos.com/app.html
+- O projekcie: https://santuos.com/about.html
 - SantuSearch: https://search.santuos.com/
 
 ## Jak zgłosić

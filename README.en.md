@@ -6,11 +6,13 @@ This is the public place for **bug reports and ideas** for SantuOS, a safe syste
 The SantuOS source code is not published here. This repository is only for talking about the system.
 
 ## About
-SantuOS is a friendly system for learning and everyday computer use: a calm desktop, the local Santu assistant, educational tools and parental controls. We also build SantuSearch, a search engine for children and young people.
+SantuOS is a friendly system for learning and everyday computer use: a calm desktop, the local Santu assistant, educational tools and parental controls. We also build SantuSearch, a search engine for children and young people, and a family messenger with a parent app (test version).
 
 ## Links
-- SantuOS website (downloads, information): https://updates.santuos.com/
-- About the project: https://updates.santuos.com/about.html
+- SantuOS website (downloads, information): https://santuos.com/en/
+- The system: https://santuos.com/en/alpha.html
+- SantuOS messenger (test version): https://santuos.com/en/app.html
+- About the project: https://santuos.com/en/about.html
 - SantuSearch: https://search.santuos.com/
 
 ## How to report
